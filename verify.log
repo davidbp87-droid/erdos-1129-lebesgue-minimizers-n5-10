@@ -1,0 +1,10 @@
+n=5: PASS params widths<1e-25, lambda=1.559490209875555.. width 2.00e-30, Krawczyk+concavity OK
+n=6: PASS params widths<1e-25, lambda=1.672210365022631.. width 2.00e-30, Krawczyk+concavity OK
+n=7: PASS params widths<1e-25, lambda=1.768134580845059.. width 2.00e-30, Krawczyk+concavity OK
+n=8: PASS params widths<1e-25, lambda=1.851599390652190.. width 2.00e-30, Krawczyk+concavity OK
+n=9: PASS params widths<1e-25, lambda=1.925457621001313.. width 2.00e-30, Krawczyk+concavity OK
+n=10: PASS params widths<1e-25, lambda=1.991684986597453.. width 2.00e-30, Krawczyk+concavity OK
+negative control 1 (shifted param box): correctly rejected
+negative control 2 (tampered lambda): correctly rejected
+negative control 3 (flipped sign): correctly rejected
+PASS
